@@ -7,7 +7,7 @@ name = "diskscan"
 version = "1.0.0"
 description = "Read-only disk usage and duplicate-file finder that is safe around Windows junctions and NTFS hard links."
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 license = { text = "MIT" }
 keywords = ["disk-usage", "duplicates", "windows", "ntfs", "junction", "cleanup"]
 classifiers = [

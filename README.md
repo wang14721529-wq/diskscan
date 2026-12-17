@@ -29,7 +29,7 @@ pip install diskscan          # once published
 pip install .
 ```
 
-Python 3.8+, no third-party dependencies.
+Python 3.9+, no third-party dependencies.
 
 ## Usage
 
