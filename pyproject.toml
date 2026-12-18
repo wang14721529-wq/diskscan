@@ -3,12 +3,13 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "diskscan"
+name = "ntfs-diskscan"
 version = "1.0.0"
 description = "Read-only disk usage and duplicate-file finder that is safe around Windows junctions and NTFS hard links."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
+authors = [{ name = "wang14721529-wq" }]
 keywords = ["disk-usage", "duplicates", "windows", "ntfs", "junction", "cleanup"]
 classifiers = [
   "License :: OSI Approved :: MIT License",
@@ -19,6 +20,11 @@ classifiers = [
   "Topic :: System :: Filesystems",
 ]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/wang14721529-wq/diskscan"
+Repository = "https://github.com/wang14721529-wq/diskscan"
+Issues = "https://github.com/wang14721529-wq/diskscan/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]

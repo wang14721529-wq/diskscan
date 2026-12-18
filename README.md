@@ -24,7 +24,7 @@ see where a discrepancy comes from.
 ## Install
 
 ```bash
-pip install diskscan          # once published
+pip install ntfs-diskscan     # once published to PyPI (installs the `diskscan` CLI)
 # or from source
 pip install .
 ```
